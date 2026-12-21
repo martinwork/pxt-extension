@@ -1,6 +1,11 @@
 
 > Open this page at [https://martinwork.github.io/pxt-extension/](https://martinwork.github.io/pxt-extension/)
 
+
+## Try the tutorial
+
+​https://makecode.microbit.org/#tutorial:https://github.com/martinwork/pxt-extension/tutorial
+
 ## Use as Extension
 
 This repository can be added as an **extension** in MakeCode.
