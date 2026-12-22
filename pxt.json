@@ -12,7 +12,8 @@
         "main.ts",
         "README.md",
         "custom.ts",
-        "tutorial.md"
+        "tutorial.md",
+        "tutorialv.md"
     ],
     "testFiles": [
         "test.ts"
