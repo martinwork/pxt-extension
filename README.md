@@ -2,9 +2,11 @@
 > Open this page at [https://martinwork.github.io/pxt-extension/](https://martinwork.github.io/pxt-extension/)
 
 
-## Try the tutorial
+## Try the tutorials
 
 ​https://makecode.microbit.org/#tutorial:https://github.com/martinwork/pxt-extension/tutorial
+
+https://makecode.microbit.org/#tutorial:https://github.com/martinwork/pxt-extension/tutorialv
 
 ## Use as Extension
 
