@@ -1,7 +1,7 @@
 # tutorialv
 
 ```package
-custom=github:martinwork/pxt-extension#v0.0.5
+extension-name=github:martinwork/pxt-extension#v0.0.6
 ```
 
 ## Introduction @showdialog
